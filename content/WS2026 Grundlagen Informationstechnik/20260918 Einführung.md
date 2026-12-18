@@ -1,3 +1,8 @@
+---
+Tags:
+  - WS2026
+  - GLIT
+---
 # Grundkonzepte der Kryptographie
 **Symmetrische Verschlüsselung:**
 Verschlüsselung: 

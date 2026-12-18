@@ -14,6 +14,7 @@ flashcards:
     sync: p2ey2h6p
 tags:
   - Bürgerliches_Recht
+  - WS2026
 ---
 #Sachenrecht #Vollmacht
 # Duldungs- und Anscheinsvollmacht

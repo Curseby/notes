@@ -1,3 +1,8 @@
+---
+tags:
+  - Projektmanagement
+  - WS2026
+---
 Einzelne Risiken haben Auswirkungen auf die anderen. Daher muss man diese immer als gesamtes betrachten und nicht als einzelnes. 
 
 Risiken verändern sich im Laufe des Projektzyklus und müssen laufend beobachtet und beurteilt werden.

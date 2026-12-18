@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Projektmanagement
+---
 Projektfunktionendiagramm
 - Einzelne Phasen
 - Einzelne Arbeitspakete

@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - GLIT
+---
 Foliensatz: Modul 6
 ![[Pasted image 20261128132549.png]]
 

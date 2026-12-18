@@ -1,3 +1,8 @@
+---
+Tags:
+  - Bürgerliches_Recht
+  - WS2026
+---
 ## 2.2. Willensmängel
 Irrtum ist am "Prüfungsrelevantesten".
 

@@ -1,17 +1,34 @@
 ---
 flashcards:
-  q-p3ht: { nid: 1794848611907, hash: q6ixh2m8, sync: yxftuizx }
-  q-upp6: { hash: frwj5wi8 }
-  q-qad9: { hash: mtkqsivt }
-  q-stkw: { hash: wjskjrgc }
-  q-mpff: { hash: 4wuyxzf2 }
-  q-tp6b: { hash: zjxxy9ts }
-  q-ddpv: { hash: s2ig5vms }
-  q-s3pk: { hash: sjdrn24x }
-  q-322n: { hash: 8pn8z4te }
-  q-susn: { hash: p9fmeg53 }
-  q-6q99: { hash: zun28qyw }
-  q-kri6: { hash: uxc2h26s }
+  q-p3ht:
+    nid: 1794848611907
+    hash: q6ixh2m8
+    sync: yxftuizx
+  q-upp6:
+    hash: frwj5wi8
+  q-qad9:
+    hash: mtkqsivt
+  q-stkw:
+    hash: wjskjrgc
+  q-mpff:
+    hash: 4wuyxzf2
+  q-tp6b:
+    hash: zjxxy9ts
+  q-ddpv:
+    hash: s2ig5vms
+  q-s3pk:
+    hash: sjdrn24x
+  q-322n:
+    hash: 8pn8z4te
+  q-susn:
+    hash: p9fmeg53
+  q-6q99:
+    hash: zun28qyw
+  q-kri6:
+    hash: uxc2h26s
+tags:
+  - WS2026
+  - Statistik
 ---
 
 # Kapitel 1: Grundlagen

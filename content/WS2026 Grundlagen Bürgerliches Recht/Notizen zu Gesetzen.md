@@ -1,4 +1,9 @@
-#Bürgerliches_Recht
+---
+tags:
+  - Bürgerliches_Recht
+  - WS2026
+---
+
 [[§22 ABGB]]
 [§24 ABGB]
 [§170 (1) ABGB]

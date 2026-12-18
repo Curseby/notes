@@ -30,6 +30,7 @@ flashcards:
     sync: 6hyzbe6b
 tags:
   - Bürgerliches_Recht
+  - WS2026
 ---
 
 ""Bisher in Recht 5 Punkte

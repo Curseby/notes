@@ -1,4 +1,5 @@
-#Übungen
+
+#Übungen #WS2026 #Statistik
 Aus dem Buch 2.2) 
 $$
 \bar{x} = \frac{48}{16}=3

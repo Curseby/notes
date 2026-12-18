@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Statistik
+---
 >Disjunkt sind Mengen die sich gegenseitig ausschließen
 ## 7.2 Die relative Häufigkeit eines Ereignisses
 Ist der Anteil von Ereignissen die auf ein spezielles Ereignis zurückzuführen ist. 

@@ -1,3 +1,8 @@
+---
+tags:
+  - Projektmanagement
+  - WS2026
+---
 Projekt Score Card - Hard Facts und Soft Facts zusammen abbilden und in Relation setzen.
 
 Wie misst man die Projektkultur und die Stimmung in dem Team. 

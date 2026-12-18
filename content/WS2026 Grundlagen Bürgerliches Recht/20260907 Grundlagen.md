@@ -10,6 +10,7 @@ flashcards:
     sync: rqgey2rr
 tags:
   - Bürgerliches_Recht
+  - WS2026
 ---
 
 Übungsblatt:

@@ -4,6 +4,9 @@ flashcards:
     nid: 1790612859373
     hash: 2uj76vcb
     sync: t4qc7gd8
+tags:
+  - WS2026
+  - Projektmanagement
 ---
 # Projektplanungsmethoden
 #Projektplan #Projektabgrenzung

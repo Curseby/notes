@@ -22,6 +22,7 @@ flashcards:
     sync: w6b5f2q2
 tags:
   - Bürgerliches_Recht
+  - WS2026
 ---
 
 #Privatrecht #Geschäftsfähigkeit #Allgemeiner_Rechtsteil 

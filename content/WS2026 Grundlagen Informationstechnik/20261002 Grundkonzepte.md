@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - GLIT
+---
 # Grundkonzepte verteilter Systeme
 Computer arbeiten in Wahrheit Dinge nacheinander ab. Sogar bei einem CPU mit mehreren Prozessen ist es eher sequentiell. Wir reden hier nicht von einem Parallelen System. 
 

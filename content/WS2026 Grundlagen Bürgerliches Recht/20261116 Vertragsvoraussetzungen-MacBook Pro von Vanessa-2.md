@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Bürgerliches_Recht
+---
 Mitarbeit und Test bisher inkl. Bonus Halbe Punkte werden aufgerundet: 24
 Hausübungspunkte: 10
 

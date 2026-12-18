@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Bürgerliches_Recht
+---
 Nachträgliche Unmöglichkeit [[§920 ABGB]]
 vom Schuldner:
 - Untergang oder Verzug

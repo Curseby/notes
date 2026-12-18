@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Bürgerliches_Recht
+---
 ## Willenserklärung
 Es gibt fälle, in denen die Willenserklärung schlüssig / konkludent erfolgt. Hierbei erfolgt die Willenserklärung aus den Begleitumständen. 
 In den meisten Fällen wird das verneint. Man darf das nur annehmen wenn kein vernünftiger Grund über bleibt, dass dieses Handeln als Willenserklärung zu verstehen ist. 

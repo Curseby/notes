@@ -2,6 +2,7 @@
 tags:
   - Projektmanagement
   - Grundlagen
+  - WS2026
 ---
 # Projektmanagement Grundbegriffe
 Jakobi - Buch vom Springerverlag gibt es eine Erkennung für das Projekt. Eine gewisse Neuartigkeit / Schwierigkeit etc. gibt es ein Problem. Wenn mehrere Personen sich organisieren aber die Ressourcen und Zeiten limitiert sind. 

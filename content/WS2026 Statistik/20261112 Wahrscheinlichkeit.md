@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Statistik
+---
 $P(B)$= die unbedingte Wahrscheinlichkeit von B
 ## 8.2. Satz der vollständigen Wahrscheinlichkeit
 Fortsetzung Beispiel. 

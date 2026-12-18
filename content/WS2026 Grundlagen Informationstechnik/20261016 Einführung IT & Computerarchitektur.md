@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - GLIT
+---
 Wenn ich Bilder habe, die ich abspeichern möchte und da die Pixel nehme, dann brauche ich für ein Schwarz Weiß Bilder pro Pixel einen Bit (1 ist Weiß, 0 ist Schwarz)
 
 Problem ist, wenn ich eine Farbe haben möchte. Eine Farbe kann in jeder beliebigen Form Schwingen. 

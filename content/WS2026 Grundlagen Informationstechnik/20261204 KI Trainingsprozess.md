@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - GLIT
+---
 Wie kann ich die Bedeutung von Wörtern einfangen und einem Computer beibringen. Wörter haben mehrere Bedeutungen. Ein Wort "Artikel" in eine Zahl umwandeln. 
 Wir verwenden hier mehrere Zahlen - die unterschiedliche Bedeutungen und Kategorien haben. Die erste Zahl ist vielleicht die Sprache, die zweite welche Art von etc...
 Lernen aus Muster über Erfahrung und viel Training. Wir sagen der KI quasi, sie soll sich die Nachbarwörter anschauen und untersuchen welche Zusammehänge sich bilden. 

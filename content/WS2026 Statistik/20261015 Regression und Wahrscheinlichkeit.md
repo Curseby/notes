@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Statistik
+---
 # 6. Lineare Regression
 Fragestellung: Wie steil ist die Gerade? Interpretation des Zusammenhangs zwischen x und y. 
 $$

@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Bürgerliches_Recht
+---
 Zwischenstand: 7 Punkte
 Zwischenprüfung - Wir dürfen den Kodex verwenden und eine Paragraphen-Liste mit Verweisen
 Stellvertretung wichtig: Eigenstudium nicht sooo wichtig. Fokus Besitz und Eigentum.

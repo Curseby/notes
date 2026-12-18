@@ -22,6 +22,7 @@ flashcards:
     sync: 9wim48b5
 tags:
   - Bürgerliches_Recht
+  - WS2026
 ---
 
 #Stellvertretung

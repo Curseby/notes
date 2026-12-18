@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Bürgerliches_Recht
+---
 # Gewährleistung
 ## Rechtsfolge
 (Erst ab Gewährleistungsfrist eingestiegen, davor selbststudium)

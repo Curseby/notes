@@ -1,3 +1,8 @@
+---
+tags:
+  - WS2026
+  - Statistik
+---
 # 4 Indexzahlen
 
 ## 4.1 Einfacher Preisindex
