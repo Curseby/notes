@@ -1,11 +1,12 @@
 ---
+tags:
+  - Bürgerliches_Recht
+  - WS2026
 flashcards:
   q-eu9j: { nid: 1798272375234, hash: ccac2ptr, sync: iwgqirjw }
   q-rq7x: { nid: 1798272375399, hash: vs8f34sf, sync: rmdfapqs }
   q-ie4k: { nid: 1798272375566, hash: j52t6eh7, sync: xigx58dq }
-  q-9vdx: { hash: xfm7dr4h }tags:
-  - Bürgerliches_Recht
-  - WS2026
+  q-9vdx: { hash: xfm7dr4h }
   q-9vdx: { nid: 1798272375065, hash: xfm7dr4h, sync: h2dkf6qn }
 ---
 #Sachenrecht #Vollmacht
