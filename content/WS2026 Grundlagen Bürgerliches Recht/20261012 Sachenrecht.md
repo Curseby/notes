@@ -1,36 +1,16 @@
 ---
 flashcards:
-  q-vq2h:
-    nid: 1791829083279
-    hash: 59j7eerk
-    sync: 43py623u
-  q-hgt6:
-    nid: 1791829083335
-    hash: 7n24ev2k
-    sync: s2krqznb
-  q-8uca:
-    nid: 1791829083365
-    hash: b56nj4cg
-    sync: c7r2gr3c
-  q-gxep:
-    nid: 1791829083393
-    hash: 5vgg6bej
-    sync: ef3szgkb
-  q-ixg8:
-    nid: 1791829083425
-    hash: nuais82u
-    sync: dr3pwz84
-  q-z8p5:
-    nid: 1791829083460
-    hash: nejx5fn7
-    sync: qxzpq39f
-  q-xuws:
-    nid: 1791830266119
-    hash: fv5rpwv3
-    sync: 6hyzbe6b
-tags:
+  q-vq2h: { nid: 1798272374092, hash: 5p87dync, sync: wv2u5cjn }
+  q-hgt6: { nid: 1798272374190, hash: 7n24ev2k, sync: gfaiqnwp }
+  q-8uca: { nid: 1798272374240, hash: b56nj4cg, sync: 26c37746 }
+  q-gxep: { nid: 1798272374390, hash: 5vgg6bej, sync: 6zd2a2tz }
+  q-ixg8: { nid: 1798272374566, hash: nuais82u, sync: c4fdk9z2 }
+  q-z8p5: { nid: 1798272374740, hash: nejx5fn7, sync: s99anvp5 }
+  q-xuws: { nid: 1798272374908, hash: fv5rpwv3, sync: hp5m29zm }
+  q-acjp: { hash: eua6e3pp }tags:
   - Bürgerliches_Recht
   - WS2026
+  q-acjp: { nid: 1798272373933, hash: eua6e3pp, sync: bhuig5fr }
 ---
 
 ""Bisher in Recht 5 Punkte
@@ -134,6 +114,7 @@ Rechtliche Kategorie.
 [§ 354 ABGB]
 Befugnis mit der Bestand und Befugnis einer Sache nach Willkür zu schalten. 
 Was ist Eigentum :: Das Recht mit Bestand und Befugnis einer Sache nach Willkür zu schalten. Rechtliche Herrschaft über eine Sache. 
+^q-acjp
 
 Eigentum ist die rechtliche Herrschaft über eine Sache. 
 #### Einschränkungen

@@ -1,25 +1,10 @@
 ---
 flashcards:
-  q-pxh8:
-    nid: 1791218157660
-    hash: dicybsi6
-    sync: zvkk4vg5
-  q-jf8v:
-    nid: 1791218157716
-    hash: un782mjp
-    sync: dmffdugw
-  q-ye4i:
-    nid: 1791218274991
-    hash: kqda8jab
-    sync: vwmkz34j
-  q-ruxd:
-    nid: 1791218275038
-    hash: kftmhsug
-    sync: cgue2vm7
-  q-wieg:
-    nid: 1791218335988
-    hash: 3xfy9dr9
-    sync: 9wim48b5
+  q-pxh8: { nid: 1798272375735, hash: dicybsi6, sync: rgdraj7m }
+  q-jf8v: { nid: 1798272375895, hash: un782mjp, sync: tsgyi6xp }
+  q-ye4i: { nid: 1798272376040, hash: kqda8jab, sync: bm9rmxnv }
+  q-ruxd: { nid: 1798272376218, hash: kftmhsug, sync: izhkhmns }
+  q-wieg: { nid: 1798272376375, hash: 3xfy9dr9, sync: tmpe5e94 }
 tags:
   - Bürgerliches_Recht
   - WS2026

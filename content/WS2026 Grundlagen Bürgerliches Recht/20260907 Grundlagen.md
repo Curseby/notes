@@ -1,13 +1,7 @@
 ---
 flashcards:
-  q-vz78:
-    nid: 1791218644895
-    hash: y8hb9tkd
-    sync: c6w2yhdi
-  q-dwty:
-    nid: 1791218776637
-    hash: j6wpe4v4
-    sync: rqgey2rr
+  q-vz78: { nid: 1798272377103, hash: y8hb9tkd, sync: zwnun2rn }
+  q-dwty: { nid: 1798272377159, hash: j6wpe4v4, sync: 4krcestp }
 tags:
   - Bürgerliches_Recht
   - WS2026

@@ -1,31 +1,17 @@
 ---
 flashcards:
-  q-p3ht:
-    nid: 1794848611907
-    hash: q6ixh2m8
-    sync: yxftuizx
-  q-upp6:
-    hash: frwj5wi8
-  q-qad9:
-    hash: mtkqsivt
-  q-stkw:
-    hash: wjskjrgc
-  q-mpff:
-    hash: 4wuyxzf2
-  q-tp6b:
-    hash: zjxxy9ts
-  q-ddpv:
-    hash: s2ig5vms
-  q-s3pk:
-    hash: sjdrn24x
-  q-322n:
-    hash: 8pn8z4te
-  q-susn:
-    hash: p9fmeg53
-  q-6q99:
-    hash: zun28qyw
-  q-kri6:
-    hash: uxc2h26s
+  q-p3ht: { nid: 1798272370787, hash: q6ixh2m8, sync: nxp73in2 }
+  q-upp6: { nid: 1798272369729, hash: frwj5wi8, sync: 92ark7wv }
+  q-qad9: { nid: 1798272369770, hash: mtkqsivt, sync: ha2xejm4 }
+  q-stkw: { nid: 1798272369820, hash: wjskjrgc, sync: jc6e5hb7 }
+  q-mpff: { nid: 1798272369882, hash: 4wuyxzf2, sync: 5b9gp7ir }
+  q-tp6b: { nid: 1798272369914, hash: zjxxy9ts, sync: u7ej2k5y }
+  q-ddpv: { nid: 1798272369972, hash: s2ig5vms, sync: xb3kt5k9 }
+  q-s3pk: { nid: 1798272370018, hash: sjdrn24x, sync: h2ijrj6t }
+  q-322n: { nid: 1798272370108, hash: 8pn8z4te, sync: n69e6kdx }
+  q-susn: { nid: 1798272370293, hash: p9fmeg53, sync: 8f3pp7qu }
+  q-6q99: { nid: 1798272370454, hash: zun28qyw, sync: qvwn926v }
+  q-kri6: { nid: 1798272370624, hash: uxc2h26s, sync: 64t6ay32 }
 tags:
   - WS2026
   - Statistik

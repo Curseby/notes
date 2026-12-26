@@ -1,9 +1,6 @@
 ---
 flashcards:
-  q-ariw:
-    nid: 1790612859373
-    hash: 2uj76vcb
-    sync: t4qc7gd8
+  q-ariw: { nid: 1798272373557, hash: 2uj76vcb, sync: a7vtu4i6 }
 tags:
   - WS2026
   - Projektmanagement

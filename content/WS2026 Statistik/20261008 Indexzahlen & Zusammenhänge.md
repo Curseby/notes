@@ -2,6 +2,10 @@
 tags:
   - WS2026
   - Statistik
+flashcards:
+  q-6v93: { nid: 1798272369532, hash: acsd4gai, sync: 2babzg4r }
+  q-48qr: { nid: 1798272369594, hash: tzpdzkdk, sync: gmakaii3 }
+  q-399e: { nid: 1798272369635, hash: jjxwt6q8, sync: 4iqhmbcf }
 ---
 # 4 Indexzahlen
 
@@ -32,10 +36,12 @@ $$
 Anhand dieses Index, kann ich die Veränderung des Preisindizes ermitteln. 
 
 Was ermittelt der Laspeyres - Preisindex? :: Vergleicht Grundsätzlich die Preisveränderung bei der gleichen Menge vom Grundjahr. 
+^q-6v93
 
 Der Paasche Index ist grundsätzlich derselbe, aber jetzt nehmen wir von jedem Produkt, die Gewichte vom Berichtsjahr. 
 
 Was ist der Unterschied zwischen Laspeyres und Paasche? :: Laspeyres verwendet bei der Menge der Güter immer das Basisjahr, wobei Paasche das aktuelle Jahr verwendet. 
+^q-48qr
 
 - **Laspeyres:** verwendet die **Mengen des Basisjahres** q0q_0
 - **Paasche:** verwendet die **Mengen des aktuellen Jahres** q1​
@@ -46,6 +52,7 @@ Vorteile sind:
 * Es ist eine realistischere Darstellung, was die tatsächlichen Ausgaben beeinflusst. 
 
 Was ist ein Vorteil des Paasche Index? :: Bildet das aktuelle Konsumverhalten besser ab, wenn ein Produkt teurer wird, und Menschen deswegen weniger kaufen, wird das auch abgebildet.
+^q-399e
 
 Weil hier aber jedes Mal die Mengen neu erheben muss, ist es aufwendiger als den Laspeyres Index zu verwenden.
 
