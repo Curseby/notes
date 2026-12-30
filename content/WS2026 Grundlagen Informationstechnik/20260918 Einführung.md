@@ -29,13 +29,7 @@ Alice schickt Bob etwas verschlüsselt.
 Mit welchem Schlüssel würde sie diese Nachricht verschlüsseln. 
 In diesem Fall müsste sie es mit dem öffentlichen Schlüssel von Bob verschlüsseln, damit Bob es mit seinem Privaten öffnen kann. 
 ```mermaid 
----
 
-config:
-
-  layout: fixed
-
----
 
 flowchart LR
 
