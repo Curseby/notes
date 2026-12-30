@@ -1,4 +1,7 @@
 ---
+tags:
+  - Bürgerliches_Recht
+  - WS2026
 flashcards:
   q-vq2h: { nid: 1798272374092, hash: 5p87dync, sync: wv2u5cjn }
   q-hgt6: { nid: 1798272374190, hash: 7n24ev2k, sync: gfaiqnwp }
@@ -7,9 +10,6 @@ flashcards:
   q-ixg8: { nid: 1798272374566, hash: nuais82u, sync: c4fdk9z2 }
   q-z8p5: { nid: 1798272374740, hash: nejx5fn7, sync: s99anvp5 }
   q-xuws: { nid: 1798272374908, hash: fv5rpwv3, sync: hp5m29zm }
-  q-acjp: { hash: eua6e3pp }tags:
-  - Bürgerliches_Recht
-  - WS2026
   q-acjp: { nid: 1798272373933, hash: eua6e3pp, sync: bhuig5fr }
 ---
 

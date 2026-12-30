@@ -181,3 +181,4 @@ back: selektive Weitergabe von Informationen und nur scheinbare Beteiligung. Bie
 
 Wichtig ist, dass jede der drei Strategien in unterschiedlichen Anwendungsfällen ihre Da-Seinsberechtigung hat. Es gibt nicht immer die eine korrekte Lösung, der Projektmanager ist auch dafür verantwortlich die Lösung durchzusetzen.
 
+ 
